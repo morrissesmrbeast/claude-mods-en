@@ -9,6 +9,16 @@ Two interface mods for Claude Code (English version; the original version with a
 
 You can install either one on its own, but they work best together: the progress box follows the colors you set in `palette`.
 
+## Screenshots
+
+**palette: 10 preset color themes** (or pick swatches and enter your own hex codes)
+
+![The 10 preset color themes in palette](docs/presets.png)
+
+**palette: animated backgrounds** (switched on automatically for Christmas and Lunar New Year)
+
+![The four animated backgrounds in palette: aurora, lanterns, starry sky and snow](docs/backgrounds.png)
+
 ## Install
 
 Type these at the Claude Code prompt (one line per mod):
