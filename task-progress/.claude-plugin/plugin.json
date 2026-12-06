@@ -1,0 +1,7 @@
+{
+  "name": "task-progress",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "A task progress box above the prompt, with a little pixel pet that keeps you company while you work",
+  "types": "./types/index.d.ts"
+}

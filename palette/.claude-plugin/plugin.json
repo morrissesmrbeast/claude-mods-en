@@ -1,0 +1,7 @@
+{
+  "name": "palette",
+  "version": "0.1.0",
+  "license": "MIT",
+  "description": "Color panel: open it with /palette or the right-click menu, click a swatch, pick a preset or enter hex codes, and the theme applies instantly",
+  "types": "./types/index.d.ts"
+}

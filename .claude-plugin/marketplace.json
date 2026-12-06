@@ -1,0 +1,17 @@
+{
+  "name": "claude-mods-en",
+  "owner": { "name": "claude-mods" },
+  "description": "Custom color themes, plus a task progress box with a little pixel pet",
+  "plugins": [
+    {
+      "name": "palette",
+      "source": "./palette",
+      "description": "Color panel: open it with /palette or the right-click menu, pick a preset or enter hex codes, and the theme applies instantly"
+    },
+    {
+      "name": "task-progress",
+      "source": "./task-progress",
+      "description": "A task progress box above the prompt, with a little pixel pet that keeps you company while you work"
+    }
+  ]
+}
